@@ -32,3 +32,7 @@ node_modules/
 
 # Git
 .git/
+
+# Build artifacts (too large for git, re-build locally)
+backend/dist/
+frontend/dist/
