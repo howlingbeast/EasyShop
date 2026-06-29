@@ -1,0 +1,39 @@
+.navbar {
+  background: rgba(30, 31, 50, 0.85);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid var(--jjk-border);
+}
+
+.nav-link {
+  color: var(--jjk-text) !important;
+  font-weight: 500;
+  padding: 0.8rem 1.2rem;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%) scaleX(0);
+  width: 60%;
+  height: 2px;
+  background: var(--jjk-blue);
+  box-shadow: 0 0 8px rgba(107, 212, 255, 0.3);
+  transition: transform 0.2s ease;
+  border-radius: 1px;
+}
+
+.nav-link:hover {
+  color: var(--jjk-blue) !important;
+}
+
+.active {
+  color: var(--jjk-blue) !important;
+}
+
+.active::after {
+  transform: translateX(-50%) scaleX(1) !important;
+}

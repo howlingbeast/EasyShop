@@ -1,0 +1,6 @@
+/* App.css — 全局应用样式覆盖 */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
